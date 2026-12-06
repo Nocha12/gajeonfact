@@ -1,0 +1,226 @@
+{
+  "channel": "가전팩트노트",
+  "handle": "@gajeonfact2026",
+  "updatedAt": "2026-12-07",
+  "items": [
+    {
+      "id": "stena-humidifier-3l",
+      "episode": "가열식 가습기 해부",
+      "tag": "1점 리뷰 해부",
+      "name": "스테나 올스텐 가열식 세이프팟 3L (STENA300)",
+      "priceBand": "15만 원대",
+      "image": "./assets/humidifier_cutout.png",
+      "specs": [
+        "통째로 빼서 설거지하는 올스텐 내솥",
+        "100도 살균 가열 · 바닥 물고임 없음",
+        "저소음 취침 모드 & 이중 안전 잠금"
+      ],
+      "keywords": [
+        "가습기",
+        "가열식",
+        "스테나",
+        "올스텐",
+        "세척"
+      ],
+      "links": [
+        {
+          "label": "쿠팡에서 최저가 보기",
+          "merchant": "coupang",
+          "url": "https://link.coupang.com/a/jgUCED1IiG"
+        },
+        {
+          "label": "롯데온에서 가격 보기",
+          "merchant": "lotteon",
+          "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fsearch%2Fsearch%2Fsearch.ecn%3Frender%3Dsearch%26platform%3Dpc%26q%3D%25EC%258A%25A4%25ED%2585%258C%25EB%2582%2598%2520%25EA%25B0%2580%25EC%2597%25B4%25EC%258B%259D%2520%25EA%25B0%2580%25EC%258A%25B5%25EA%25B8%25B0%25203L"
+        },
+        {
+          "label": "G마켓에서 비교하기",
+          "merchant": "gmarket",
+          "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.gmarket.co.kr%2Fn%2Fsearch%3Fkeyword%3D%25EC%258A%25A4%25ED%2585%258C%25EB%2582%2598%2520%25EA%25B0%2580%25EC%2597%25B4%25EC%258B%259D%2520%25EA%25B0%2580%25EC%258A%25B5%25EA%25B8%25B0%25203L"
+        }
+      ]
+    },
+    {
+      "id": "winix-zeros-purifier",
+      "episode": "공기청정기 오해 팩트",
+      "tag": "오해 vs 팩트",
+      "name": "위닉스 제로S 공기청정기 43.1㎡ (AZSE430-JWK)",
+      "priceBand": "15만 원대",
+      "image": "./assets/purifier_cutout.png",
+      "specs": [
+        "CA 인증 13평형 실청정면적(CADR) 검증",
+        "마이크로 집진 필터 · 24시간 약풍 저전력",
+        "유지비 부담 적은 호환 필터 구조"
+      ],
+      "keywords": [
+        "공기청정기",
+        "위닉스",
+        "제로S",
+        "전기세",
+        "헤파필터"
+      ],
+      "links": [
+        {
+          "label": "쿠팡에서 최저가 보기",
+          "merchant": "coupang",
+          "url": "https://link.coupang.com/a/jgUDIgnrhs"
+        },
+        {
+          "label": "롯데온에서 가격 보기",
+          "merchant": "lotteon",
+          "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fsearch%2Fsearch%2Fsearch.ecn%3Frender%3Dsearch%26platform%3Dpc%26q%3D%25EC%259C%2584%25EB%258B%2589%25EC%258A%25A4%2520%25EC%25A0%259C%25EB%25A1%259CS%2520%25EA%25B3%25B5%25EA%25B8%25B0%25EC%25B2%25AD%25EC%25A0%2595%25EA%25B8%25B0"
+        },
+        {
+          "label": "G마켓에서 비교하기",
+          "merchant": "gmarket",
+          "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.gmarket.co.kr%2Fn%2Fsearch%3Fkeyword%3D%25EC%259C%2584%25EB%258B%2589%25EC%258A%25A4%2520%25EC%25A0%259C%25EB%25A1%259CS%2520%25EA%25B3%25B5%25EA%25B8%25B0%25EC%25B2%25AD%25EC%25A0%2595%25EA%25B8%25B0"
+        }
+      ]
+    },
+    {
+      "id": "navien-carbon-mat",
+      "episode": "겨울 카본매트 점검",
+      "tag": "사기 전 3초 점검",
+      "name": "경동나비엔 숙면 DC 카본매트 (EME510-SP)",
+      "priceBand": "21만 원대",
+      "image": "./assets/carbonmat_cutout.png",
+      "specs": [
+        "DC 저전압 EMF 전자파 안심 인증",
+        "단선 걱정 줄인 고강도 탄소섬유 열선",
+        "분리형 방수 커넥터 · 세탁기 물세탁 가능"
+      ],
+      "keywords": [
+        "카본매트",
+        "전기요",
+        "경동나비엔",
+        "숙면매트",
+        "전자파"
+      ],
+      "links": [
+        {
+          "label": "쿠팡에서 최저가 보기",
+          "merchant": "coupang",
+          "url": "https://link.coupang.com/a/jgUELRZhdY"
+        },
+        {
+          "label": "롯데온에서 가격 보기",
+          "merchant": "lotteon",
+          "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fsearch%2Fsearch%2Fsearch.ecn%3Frender%3Dsearch%26platform%3Dpc%26q%3D%25EA%25B2%25BD%25EB%258F%2599%25EB%2582%2598%25EB%25B9%2584%25EC%2597%2594%2520%25EC%2588%2599%25EB%25A9%25B4%2520%25EC%25B9%25B4%25EB%25B3%25B8%25EB%25A7%25A4%25ED%258A%25B8"
+        },
+        {
+          "label": "G마켓에서 비교하기",
+          "merchant": "gmarket",
+          "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.gmarket.co.kr%2Fn%2Fsearch%3Fkeyword%3D%25EA%25B2%25BD%25EB%258F%2599%25EB%2582%2598%25EB%25B9%2584%25EC%2597%2594%2520%25EC%2588%2599%25EB%25A9%25B4%2520%25EC%25B9%25B4%25EB%25B3%25B8%25EB%25A7%25A4%25ED%258A%25B8"
+        }
+      ]
+    },
+    {
+      "id": "dibea-thenew-vac",
+      "episode": "무선청소기 3종 비교",
+      "tag": "입문 가성비 · 1.5kg",
+      "name": "디베아 진공 무선청소기 THE NEW",
+      "priceBand": "16만 원대",
+      "image": "./assets/vac_entry_cutout.png",
+      "specs": [
+        "가벼운 손목 부담 · 원룸/자취방 입문용",
+        "부담 없는 가격대의 기본 흡입력",
+        "단점: 카펫·긴 머리카락 엉킴 주의"
+      ],
+      "keywords": [
+        "무선청소기",
+        "디베아",
+        "차이슨",
+        "가성비"
+      ],
+      "links": [
+        {
+          "label": "쿠팡에서 최저가 보기",
+          "merchant": "coupang",
+          "url": "https://link.coupang.com/a/jgUFQ9f9O0"
+        },
+        {
+          "label": "롯데온에서 가격 보기",
+          "merchant": "lotteon",
+          "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fsearch%2Fsearch%2Fsearch.ecn%3Frender%3Dsearch%26platform%3Dpc%26q%3D%25EB%2594%2594%25EB%25B2%25A0%25EC%2595%2584%2520%25EB%25AC%25B4%25EC%2584%25A0%25EC%25B2%25AD%25EC%2586%258C%25EA%25B8%25B0"
+        },
+        {
+          "label": "G마켓에서 비교하기",
+          "merchant": "gmarket",
+          "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.gmarket.co.kr%2Fn%2Fsearch%3Fkeyword%3D%25EB%2594%2594%25EB%25B2%25A0%25EC%2595%2584%2520%25EB%25AC%25B4%25EC%2584%25A0%25EC%25B2%25AD%25EC%2586%258C%25EA%25B8%25B0"
+        }
+      ]
+    },
+    {
+      "id": "shark-evo-vac",
+      "episode": "무선청소기 3종 비교",
+      "tag": "균형 중급형 · 1.9kg",
+      "name": "샤크 에보파워시스템 부스트+ 무선청소기",
+      "priceBand": "60만 원대",
+      "image": "./assets/vac_mid_cutout.png",
+      "specs": [
+        "침대 밑 꺾이는 플렉스 관절 구조",
+        "머리카락 엉킴 방지 듀얼 브러시롤",
+        "자동 먼지 비움 클린스테이션 지원"
+      ],
+      "keywords": [
+        "무선청소기",
+        "샤크",
+        "에보파워",
+        "머리카락"
+      ],
+      "links": [
+        {
+          "label": "쿠팡에서 최저가 보기",
+          "merchant": "coupang",
+          "url": "https://link.coupang.com/a/jgUGUsmB8m"
+        },
+        {
+          "label": "롯데온에서 가격 보기",
+          "merchant": "lotteon",
+          "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fsearch%2Fsearch%2Fsearch.ecn%3Frender%3Dsearch%26platform%3Dpc%26q%3D%25EC%2583%25A4%25ED%2581%25AC%2520%25EC%2597%2590%25EB%25B3%25B4%25ED%258C%258C%25EC%259B%258C%25EC%258B%259C%25EC%258A%25A4%25ED%2585%259C%2520%25EB%25AC%25B4%25EC%2584%25A0%25EC%25B2%25AD%25EC%2586%258C%25EA%25B8%25B0"
+        },
+        {
+          "label": "G마켓에서 비교하기",
+          "merchant": "gmarket",
+          "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.gmarket.co.kr%2Fn%2Fsearch%3Fkeyword%3D%25EC%2583%25A4%25ED%2581%25AC%2520%25EC%2597%2590%25EB%25B3%25B4%25ED%258C%258C%25EC%259B%258C%25EC%258B%259C%25EC%258A%25A4%25ED%2585%259C%2520%25EB%25AC%25B4%25EC%2584%25A0%25EC%25B2%25AD%25EC%2586%258C%25EA%25B8%25B0"
+        }
+      ]
+    },
+    {
+      "id": "samsung-bespoke-jet",
+      "episode": "무선청소기 3종 비교",
+      "tag": "고스펙 플래그십 · 400W",
+      "name": "삼성 비스포크 제트 AI 400W 무선청소기",
+      "priceBand": "140만 원대",
+      "image": "./assets/vac_pro_cutout.png",
+      "specs": [
+        "최대 400W 압도적 흡입력 & AI 바닥 감지",
+        "올인원 청정스테이션 자동 먼지 비움",
+        "국내 최강 AS망과 긴 배터리 수명"
+      ],
+      "keywords": [
+        "무선청소기",
+        "삼성",
+        "비스포크제트",
+        "400W"
+      ],
+      "links": [
+        {
+          "label": "쿠팡에서 최저가 보기",
+          "merchant": "coupang",
+          "url": "https://link.coupang.com/a/jgUH0hHmk8"
+        },
+        {
+          "label": "롯데온에서 가격 보기",
+          "merchant": "lotteon",
+          "url": "https://click.linkprice.com/click.php?m=lotteon&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.lotteon.com%2Fsearch%2Fsearch%2Fsearch.ecn%3Frender%3Dsearch%26platform%3Dpc%26q%3D%25EC%2582%25BC%25EC%2584%25B1%2520%25EB%25B9%2584%25EC%258A%25A4%25ED%258F%25AC%25ED%2581%25AC%2520%25EC%25A0%259C%25ED%258A%25B8%2520AI%2520%25EB%25AC%25B4%25EC%2584%25A0%25EC%25B2%25AD%25EC%2586%258C%25EA%25B8%25B0"
+        },
+        {
+          "label": "G마켓에서 비교하기",
+          "merchant": "gmarket",
+          "url": "https://click.linkprice.com/click.php?m=gmarket&a=A100710938&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.gmarket.co.kr%2Fn%2Fsearch%3Fkeyword%3D%25EC%2582%25BC%25EC%2584%25B1%2520%25EB%25B9%2584%25EC%258A%25A4%25ED%258F%25AC%25ED%2581%25AC%2520%25EC%25A0%259C%25ED%258A%25B8%2520AI%2520%25EB%25AC%25B4%25EC%2584%25A0%25EC%25B2%25AD%25EC%2586%258C%25EA%25B8%25B0"
+        }
+      ]
+    }
+  ]
+}
